@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gestión de Contactos</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Gestión de Contactos</h2>
+    
+    <form id="contactForm">
+      <input type="hidden" id="contactId" />
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required />
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" required />
+
+      <label for="telefono">Teléfono:</label>
+      <input type="text" id="telefono" />
+
+      <button type="submit">Guardar</button>
+      <button type="button" id="btnLimpiar">Limpiar</button>
+    </form>
+
+    <hr />
+
+    <h3>Contactos Registrados</h3>
+    <div id="listaContactos"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
